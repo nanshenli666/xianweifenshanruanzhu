@@ -1,0 +1,163 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="623pt" height="1094pt" viewBox="0.00 0.00 622.62 1093.60">
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(4 1089.6)">
+<title>Architecture</title>
+<polygon fill="#ffffff" stroke="transparent" points="-4,4 -4,-1089.6 618.624,-1089.6 618.624,4 -4,4"/>
+<text text-anchor="middle" x="307.312" y="-1063.6" font-family="Microsoft YaHei" font-size="20.00" fill="#000000">基于BSE图像的水泥基复合材料纤维取向特征定量分析软件 - 功能架构图</text>
+<g id="clust1" class="cluster">
+<title>cluster_System</title>
+<polygon fill="#f5f5f5" stroke="#000000" stroke-dasharray="5,2" points="141.3944,-8 141.3944,-974.8 463.3944,-974.8 463.3944,-8 141.3944,-8"/>
+<text text-anchor="middle" x="302.3944" y="-952.8" font-family="Microsoft YaHei" font-size="20.00" fill="#000000">浏览器客户端 (B/S架构)</text>
+</g>
+<g id="clust2" class="cluster">
+<title>cluster_UI</title>
+<polygon fill="#e8f5e9" stroke="#000000" points="181.3944,-16 181.3944,-131.4 435.3944,-131.4 435.3944,-16 181.3944,-16"/>
+<text text-anchor="middle" x="308.3944" y="-109.4" font-family="Microsoft YaHei" font-size="20.00" fill="#000000">交互界面层</text>
+</g>
+<g id="clust3" class="cluster">
+<title>cluster_Core</title>
+<polygon fill="#fff3e0" stroke="#000000" points="149.3944,-204.2 149.3944,-934.8 455.3944,-934.8 455.3944,-204.2 149.3944,-204.2"/>
+<text text-anchor="middle" x="302.3944" y="-912.8" font-family="Microsoft YaHei" font-size="20.00" fill="#000000">核心逻辑层 (JavaScript Engine)</text>
+</g>
+<!-- User -->
+<g id="node1" class="node">
+<title>User</title>
+<ellipse fill="#e3f2fd" stroke="#000000" cx="353.3944" cy="-1035.6" rx="55.9463" ry="18"/>
+<text text-anchor="middle" x="353.3944" y="-1031.4" font-family="Microsoft YaHei" font-size="14.00" fill="#000000">用户 (User)</text>
+</g>
+<!-- Mod_Import -->
+<g id="node4" class="node">
+<title>Mod_Import</title>
+<polygon fill="#ffccbc" stroke="#000000" points="311.1576,-894.6019 157.6312,-894.6019 157.6312,-890.6019 153.6312,-890.6019 153.6312,-886.6019 157.6312,-886.6019 157.6312,-861.3981 153.6312,-861.3981 153.6312,-857.3981 157.6312,-857.3981 157.6312,-853.3981 311.1576,-853.3981 311.1576,-894.6019"/>
+<polyline fill="none" stroke="#000000" points="157.6312,-890.6019 161.6312,-890.6019 161.6312,-886.6019 157.6312,-886.6019 "/>
+<polyline fill="none" stroke="#000000" points="157.6312,-861.3981 161.6312,-861.3981 161.6312,-857.3981 157.6312,-857.3981 "/>
+<text text-anchor="middle" x="234.3944" y="-878.2" font-family="Microsoft YaHei" font-size="14.00" fill="#000000">1. 智能导入与解析</text>
+<text text-anchor="middle" x="234.3944" y="-861.4" font-family="Microsoft YaHei" font-size="14.00" fill="#000000">(SheetJS Engine)</text>
+</g>
+<!-- User&#45;&gt;Mod_Import -->
+<g id="edge1" class="edge">
+<title>User-&gt;Mod_Import</title>
+<path fill="none" stroke="#000000" d="M309.1797,-1024.4181C286.1373,-1017.6908 261.225,-1008.6908 253.745,-999.6 231.9923,-973.1627 229.5007,-932.6271 230.9123,-904.7985"/>
+<polygon fill="#000000" stroke="#000000" points="234.4045,-905.0312 231.6124,-894.8109 227.4216,-904.5417 234.4045,-905.0312"/>
+<text text-anchor="middle" x="302.2191" y="-987" font-family="Microsoft YaHei" font-size="14.00" fill="#000000">上传Excel/CSV</text>
+</g>
+<!-- Mod_Export -->
+<g id="node9" class="node">
+<title>Mod_Export</title>
+<polygon fill="#ffccbc" stroke="#000000" points="447.6745,-894.6019 329.1143,-894.6019 329.1143,-890.6019 325.1143,-890.6019 325.1143,-886.6019 329.1143,-886.6019 329.1143,-861.3981 325.1143,-861.3981 325.1143,-857.3981 329.1143,-857.3981 329.1143,-853.3981 447.6745,-853.3981 447.6745,-894.6019"/>
+<polyline fill="none" stroke="#000000" points="329.1143,-890.6019 333.1143,-890.6019 333.1143,-886.6019 329.1143,-886.6019 "/>
+<polyline fill="none" stroke="#000000" points="329.1143,-861.3981 333.1143,-861.3981 333.1143,-857.3981 329.1143,-857.3981 "/>
+<text text-anchor="middle" x="388.3944" y="-878.2" font-family="Microsoft YaHei" font-size="14.00" fill="#000000">6. 科研数据导出</text>
+<text text-anchor="middle" x="388.3944" y="-861.4" font-family="Microsoft YaHei" font-size="14.00" fill="#000000">(Origin Adaptor)</text>
+</g>
+<!-- User&#45;&gt;Mod_Export -->
+<g id="edge8" class="edge">
+<title>User-&gt;Mod_Export</title>
+<path fill="none" stroke="#000000" d="M352.6075,-1017.4016C352.472,-1007.1702 352.8129,-994.2014 354.6812,-982.8 359.1258,-955.6769 368.6817,-925.9349 376.4888,-904.4126"/>
+<polygon fill="#000000" stroke="#000000" points="379.8401,-905.4416 380.0391,-894.8486 373.2777,-903.0054 379.8401,-905.4416"/>
+<text text-anchor="middle" x="391.751" y="-987" font-family="Microsoft YaHei" font-size="14.00" fill="#000000">下载结果</text>
+</g>
+<!-- Dashboard -->
+<g id="node2" class="node">
+<title>Dashboard</title>
+<polygon fill="#ffffff" stroke="#000000" points="307.3767,-24.5 307.3767,-90.9 427.4121,-90.9 427.4121,-24.5 307.3767,-24.5"/>
+<text text-anchor="middle" x="367.3944" y="-74.3" font-family="Microsoft YaHei" font-size="14.00" fill="#000000">交互式仪表盘</text>
+<polyline fill="none" stroke="#000000" points="307.3767,-66.1 427.4121,-66.1 "/>
+<text text-anchor="middle" x="367.3944" y="-49.5" font-family="Microsoft YaHei" font-size="14.00" fill="#000000">关键指标展示</text>
+<text text-anchor="middle" x="367.3944" y="-32.7" font-family="Microsoft YaHei" font-size="14.00" fill="#000000">(Count, Avg θ, η)</text>
+</g>
+<!-- ControlPanel -->
+<g id="node3" class="node">
+<title>ControlPanel</title>
+<polygon fill="#ffffff" stroke="#000000" points="189.0066,-24.5 189.0066,-90.9 289.7822,-90.9 289.7822,-24.5 189.0066,-24.5"/>
+<text text-anchor="middle" x="239.3944" y="-74.3" font-family="Microsoft YaHei" font-size="14.00" fill="#000000">参数控制区</text>
+<polyline fill="none" stroke="#000000" points="189.0066,-66.1 289.7822,-66.1 "/>
+<text text-anchor="middle" x="239.3944" y="-49.5" font-family="Microsoft YaHei" font-size="14.00" fill="#000000">原图尺寸设定</text>
+<text text-anchor="middle" x="239.3944" y="-32.7" font-family="Microsoft YaHei" font-size="14.00" fill="#000000">画布更新按钮</text>
+</g>
+<!-- Mod_QA -->
+<g id="node5" class="node">
+<title>Mod_QA</title>
+<polygon fill="#ffccbc" stroke="#000000" points="353.804,-686.2019 216.9848,-686.2019 216.9848,-682.2019 212.9848,-682.2019 212.9848,-678.2019 216.9848,-678.2019 216.9848,-652.9981 212.9848,-652.9981 212.9848,-648.9981 216.9848,-648.9981 216.9848,-644.9981 353.804,-644.9981 353.804,-686.2019"/>
+<polyline fill="none" stroke="#000000" points="216.9848,-682.2019 220.9848,-682.2019 220.9848,-678.2019 216.9848,-678.2019 "/>
+<polyline fill="none" stroke="#000000" points="216.9848,-652.9981 220.9848,-652.9981 220.9848,-648.9981 216.9848,-648.9981 "/>
+<text text-anchor="middle" x="285.3944" y="-669.8" font-family="Microsoft YaHei" font-size="14.00" fill="#000000">2. 数据质量诊断</text>
+<text text-anchor="middle" x="285.3944" y="-653" font-family="Microsoft YaHei" font-size="14.00" fill="#000000">(Quality Assessment)</text>
+</g>
+<!-- Mod_Import&#45;&gt;Mod_QA -->
+<g id="edge2" class="edge">
+<title>Mod_Import-&gt;Mod_QA</title>
+<path fill="none" stroke="#000000" d="M237.0408,-853.2607C238.2401,-842.1418 239.3944,-828.1952 239.3944,-815.7 239.3944,-815.7 239.3944,-815.7 239.3944,-723.9 239.3944,-712.7457 244.6481,-702.4722 251.6046,-693.758"/>
+<polygon fill="#000000" stroke="#000000" points="254.2998,-695.9948 258.3699,-686.213 249.0881,-691.3217 254.2998,-695.9948"/>
+<text text-anchor="middle" x="269.5357" y="-765.6" font-family="Microsoft YaHei" font-size="14.00" fill="#000000">原始数据流</text>
+</g>
+<!-- Mod_Calc -->
+<g id="node6" class="node">
+<title>Mod_Calc</title>
+<polygon fill="#ffccbc" stroke="#000000" points="378.5604,-477.8019 220.2284,-477.8019 220.2284,-473.8019 216.2284,-473.8019 216.2284,-469.8019 220.2284,-469.8019 220.2284,-444.5981 216.2284,-444.5981 216.2284,-440.5981 220.2284,-440.5981 220.2284,-436.5981 378.5604,-436.5981 378.5604,-477.8019"/>
+<polyline fill="none" stroke="#000000" points="220.2284,-473.8019 224.2284,-473.8019 224.2284,-469.8019 220.2284,-469.8019 "/>
+<polyline fill="none" stroke="#000000" points="220.2284,-444.5981 224.2284,-444.5981 224.2284,-440.5981 220.2284,-440.5981 "/>
+<text text-anchor="middle" x="299.3944" y="-461.4" font-family="Microsoft YaHei" font-size="14.00" fill="#000000">3. 微观参数计算</text>
+<text text-anchor="middle" x="299.3944" y="-444.6" font-family="Microsoft YaHei" font-size="14.00" fill="#000000">(Micromechanics Model)</text>
+</g>
+<!-- Mod_QA&#45;&gt;Mod_Calc -->
+<g id="edge3" class="edge">
+<title>Mod_QA-&gt;Mod_Calc</title>
+<path fill="none" stroke="#000000" d="M290.1579,-644.9431C292.3167,-633.8476 294.3944,-619.8969 294.3944,-607.3 294.3944,-607.3 294.3944,-607.3 294.3944,-515.5 294.3944,-506.5191 294.9907,-496.7883 295.7714,-487.8967"/>
+<polygon fill="#000000" stroke="#000000" points="299.2551,-488.2332 296.748,-477.9393 292.2885,-487.5499 299.2551,-488.2332"/>
+<text text-anchor="middle" x="323.366" y="-557.2" font-family="Microsoft YaHei" font-size="14.00" fill="#000000">清洗后数据</text>
+</g>
+<!-- Mod_Calc&#45;&gt;Dashboard -->
+<g id="edge6" class="edge">
+<title>Mod_Calc-&gt;Dashboard</title>
+<path fill="none" stroke="#000000" d="M377.1978,-436.521C391.6973,-427.9325 402.3944,-415.8519 402.3944,-398.9 402.3944,-398.9 402.3944,-398.9 402.3944,-326.1 402.3944,-290.7777 427.8897,-288.3158 435.3944,-253.8 440.078,-232.2588 440.1467,-225.7261 435.3944,-204.2 427.2125,-167.1394 408.6736,-128.3151 393.0167,-99.952"/>
+<polygon fill="#000000" stroke="#000000" points="396.0051,-98.1255 388.0513,-91.1263 389.9043,-101.5579 396.0051,-98.1255"/>
+<text text-anchor="middle" x="440.6444" y="-295" font-family="Microsoft YaHei" font-size="14.00" fill="#000000">更新数值</text>
+</g>
+<!-- Mod_Viz -->
+<g id="node7" class="node">
+<title>Mod_Viz</title>
+<polygon fill="#ffccbc" stroke="#000000" points="279.2281,-253.6019 157.5607,-253.6019 157.5607,-249.6019 153.5607,-249.6019 153.5607,-245.6019 157.5607,-245.6019 157.5607,-220.3981 153.5607,-220.3981 153.5607,-216.3981 157.5607,-216.3981 157.5607,-212.3981 279.2281,-212.3981 279.2281,-253.6019"/>
+<polyline fill="none" stroke="#000000" points="157.5607,-249.6019 161.5607,-249.6019 161.5607,-245.6019 157.5607,-245.6019 "/>
+<polyline fill="none" stroke="#000000" points="157.5607,-220.3981 161.5607,-220.3981 161.5607,-216.3981 157.5607,-216.3981 "/>
+<text text-anchor="middle" x="218.3944" y="-237.2" font-family="Microsoft YaHei" font-size="14.00" fill="#000000">4. 可视化重构</text>
+<text text-anchor="middle" x="218.3944" y="-220.4" font-family="Microsoft YaHei" font-size="14.00" fill="#000000">(Canvas Renderer)</text>
+</g>
+<!-- Mod_Calc&#45;&gt;Mod_Viz -->
+<g id="edge4" class="edge">
+<title>Mod_Calc-&gt;Mod_Viz</title>
+<path fill="none" stroke="#000000" d="M247.8596,-436.3349C234.3057,-427.3073 223.3944,-415.0306 223.3944,-398.9 223.3944,-398.9 223.3944,-398.9 223.3944,-299.2 223.3944,-287.6706 222.631,-275.0437 221.7008,-263.9374"/>
+<polygon fill="#000000" stroke="#000000" points="225.1736,-263.48 220.7773,-253.8404 218.2027,-264.1177 225.1736,-263.48"/>
+<text text-anchor="middle" x="249.6444" y="-348.8" font-family="Microsoft YaHei" font-size="14.00" fill="#000000">几何参数</text>
+</g>
+<!-- Mod_Stat -->
+<g id="node8" class="node">
+<title>Mod_Stat</title>
+<polygon fill="#ffccbc" stroke="#000000" points="426.0383,-253.6019 296.7505,-253.6019 296.7505,-249.6019 292.7505,-249.6019 292.7505,-245.6019 296.7505,-245.6019 296.7505,-220.3981 292.7505,-220.3981 292.7505,-216.3981 296.7505,-216.3981 296.7505,-212.3981 426.0383,-212.3981 426.0383,-253.6019"/>
+<polyline fill="none" stroke="#000000" points="296.7505,-249.6019 300.7505,-249.6019 300.7505,-245.6019 296.7505,-245.6019 "/>
+<polyline fill="none" stroke="#000000" points="296.7505,-220.3981 300.7505,-220.3981 300.7505,-216.3981 296.7505,-216.3981 "/>
+<text text-anchor="middle" x="361.3944" y="-237.2" font-family="Microsoft YaHei" font-size="14.00" fill="#000000">5. 统计图表生成</text>
+<text text-anchor="middle" x="361.3944" y="-220.4" font-family="Microsoft YaHei" font-size="14.00" fill="#000000">(Distribution Logic)</text>
+</g>
+<!-- Mod_Calc&#45;&gt;Mod_Stat -->
+<g id="edge5" class="edge">
+<title>Mod_Calc-&gt;Mod_Stat</title>
+<path fill="none" stroke="#000000" d="M309.1319,-436.3545C313.3731,-425.4429 317.3944,-411.7175 317.3944,-398.9 317.3944,-398.9 317.3944,-398.9 317.3944,-299.2 317.3944,-285.4538 324.0559,-272.3823 332.195,-261.5416"/>
+<polygon fill="#000000" stroke="#000000" points="334.9821,-263.6626 338.6211,-253.7123 329.5713,-259.2215 334.9821,-263.6626"/>
+<text text-anchor="middle" x="345.3923" y="-348.8" font-family="Microsoft YaHei" font-size="14.00" fill="#000000">统计参数</text>
+</g>
+<!-- Mod_Viz&#45;&gt;ControlPanel -->
+<g id="edge7" class="edge">
+<title>Mod_Viz-&gt;ControlPanel</title>
+<path fill="none" stroke="#000000" d="M220.8858,-212.2024C224.149,-184.9624 229.953,-136.5131 234.1938,-101.1123"/>
+<polygon fill="#000000" stroke="#000000" points="237.6857,-101.3886 235.4001,-91.0432 230.7354,-100.5559 237.6857,-101.3886"/>
+<text text-anchor="middle" x="255.778" y="-162.6" font-family="Microsoft YaHei" font-size="14.00" fill="#000000">渲染反馈</text>
+</g>
+<!-- Mod_Export&#45;&gt;User -->
+<g id="edge9" class="edge">
+<title>Mod_Export-&gt;User</title>
+<path fill="none" stroke="#000000" d="M404.9631,-894.9403C423.4574,-921.0529 448.2222,-966.3059 427.3944,-999.6 422.1645,-1007.9602 414.3753,-1014.4293 405.787,-1019.4192"/>
+<polygon fill="#000000" stroke="#000000" points="403.9348,-1016.4351 396.6217,-1024.1011 407.1193,-1022.6689 403.9348,-1016.4351"/>
+<text text-anchor="middle" x="457.312" y="-987" font-family="Microsoft YaHei" font-size="14.00" fill="#000000">生成.xlsx</text>
+</g>
+</g>
+</svg>

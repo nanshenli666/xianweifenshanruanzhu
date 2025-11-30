@@ -1,0 +1,197 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="456pt" height="949pt" viewBox="0.00 0.00 456.13 949.40">
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(4 945.4)">
+<title>Flowchart</title>
+<polygon fill="#ffffff" stroke="transparent" points="-4,4 -4,-945.4 452.1308,-945.4 452.1308,4 -4,4"/>
+<g id="clust1" class="cluster">
+<title>cluster_Output</title>
+</g>
+<!-- Start -->
+<g id="node1" class="node">
+<title>Start</title>
+<ellipse fill="#c8e6c9" stroke="#000000" cx="238" cy="-923.4" rx="35.3587" ry="18"/>
+<text text-anchor="middle" x="238" y="-919.2" font-family="Microsoft YaHei" font-size="14.00" fill="#000000">开始</text>
+</g>
+<!-- Input -->
+<g id="node2" class="node">
+<title>Input</title>
+<polygon fill="#fff9c4" stroke="#000000" points="412.9803,-868.5002 134.6258,-868.5002 63.0197,-785.0998 341.3742,-785.0998 412.9803,-868.5002"/>
+<text text-anchor="middle" x="238" y="-831" font-family="Microsoft YaHei" font-size="14.00" fill="#000000">导入 ImageJ 导出文件</text>
+<text text-anchor="middle" x="238" y="-814.2" font-family="Microsoft YaHei" font-size="14.00" fill="#000000">(.xlsx / .csv)</text>
+</g>
+<!-- Start&#45;&gt;Input -->
+<g id="edge1" class="edge">
+<title>Start-&gt;Input</title>
+<path fill="none" stroke="#000000" d="M238,-905.2303C238,-897.6044 238,-888.3101 238,-878.823"/>
+<polygon fill="#000000" stroke="#000000" points="241.5001,-878.5228 238,-868.5228 234.5001,-878.5228 241.5001,-878.5228"/>
+</g>
+<!-- Parse -->
+<g id="node3" class="node">
+<title>Parse</title>
+<polygon fill="#ffffff" stroke="#000000" points="318.2408,-748.0019 157.7592,-748.0019 157.7592,-706.7981 318.2408,-706.7981 318.2408,-748.0019"/>
+<text text-anchor="middle" x="238" y="-731.6" font-family="Microsoft YaHei" font-size="14.00" fill="#000000">系统自动解析数据</text>
+<text text-anchor="middle" x="238" y="-714.8" font-family="Microsoft YaHei" font-size="14.00" fill="#000000">(提取 Major, Minor, X, Y)</text>
+</g>
+<!-- Input&#45;&gt;Parse -->
+<g id="edge2" class="edge">
+<title>Input-&gt;Parse</title>
+<path fill="none" stroke="#000000" d="M238,-784.9335C238,-775.9801 238,-766.6788 238,-758.2315"/>
+<polygon fill="#000000" stroke="#000000" points="241.5001,-758.0787 238,-748.0787 234.5001,-758.0788 241.5001,-758.0787"/>
+</g>
+<!-- CheckQA -->
+<g id="node4" class="node">
+<title>CheckQA</title>
+<polygon fill="#ffecb3" stroke="#000000" points="238,-669.7002 81.4093,-628 238,-586.2998 394.5907,-628 238,-669.7002"/>
+<text text-anchor="middle" x="238" y="-632.2" font-family="Microsoft YaHei" font-size="14.00" fill="#000000">数据质量诊断</text>
+<text text-anchor="middle" x="238" y="-615.4" font-family="Microsoft YaHei" font-size="14.00" fill="#000000">(样本量&gt;50? 噪点&lt;5%?)</text>
+</g>
+<!-- Parse&#45;&gt;CheckQA -->
+<g id="edge3" class="edge">
+<title>Parse-&gt;CheckQA</title>
+<path fill="none" stroke="#000000" d="M238,-706.3198C238,-698.5356 238,-689.3304 238,-680.0166"/>
+<polygon fill="#000000" stroke="#000000" points="241.5001,-679.9294 238,-669.9295 234.5001,-679.9295 241.5001,-679.9294"/>
+</g>
+<!-- Warning -->
+<g id="node5" class="node">
+<title>Warning</title>
+<polygon fill="#ffcdd2" stroke="#000000" points="250.1495,-533.4019 113.8505,-533.4019 113.8505,-492.1981 250.1495,-492.1981 250.1495,-533.4019"/>
+<text text-anchor="middle" x="182" y="-517" font-family="Microsoft YaHei" font-size="14.00" fill="#000000">显示警告/不可用提示</text>
+<text text-anchor="middle" x="182" y="-500.2" font-family="Microsoft YaHei" font-size="14.00" fill="#000000">(给出修正建议)</text>
+</g>
+<!-- CheckQA&#45;&gt;Warning -->
+<g id="edge4" class="edge">
+<title>CheckQA-&gt;Warning</title>
+<path fill="none" stroke="#000000" d="M215.1478,-592.0185C210.694,-584.3627 206.2538,-576.2248 202.5196,-568.4 198.6656,-560.3241 195.062,-551.3185 191.9835,-542.9469"/>
+<polygon fill="#000000" stroke="#000000" points="195.2743,-541.7545 188.6272,-533.5043 188.6785,-544.099 195.2743,-541.7545"/>
+<text text-anchor="middle" x="238.7402" y="-555.8" font-family="Microsoft YaHei" font-size="14.00" fill="#000000"> 质量异常</text>
+</g>
+<!-- Process1 -->
+<g id="node6" class="node">
+<title>Process1</title>
+<polygon fill="#ffffff" stroke="#000000" points="312.3833,-439.0019 153.6167,-439.0019 153.6167,-397.7981 312.3833,-397.7981 312.3833,-439.0019"/>
+<text text-anchor="middle" x="233" y="-422.6" font-family="Microsoft YaHei" font-size="14.00" fill="#000000">执行椭圆拟合反算</text>
+<text text-anchor="middle" x="233" y="-405.8" font-family="Microsoft YaHei" font-size="14.00" fill="#000000">θ = arccos(Minor/Major)</text>
+</g>
+<!-- CheckQA&#45;&gt;Process1 -->
+<g id="edge5" class="edge">
+<title>CheckQA-&gt;Process1</title>
+<path fill="none" stroke="#000000" d="M264.6472,-593.3586C269.3239,-585.5414 273.4917,-576.9998 276,-568.4 289.8384,-520.9547 296.0779,-502.3601 276,-457.2 274.3469,-453.4817 272.1419,-449.9695 269.6008,-446.6909"/>
+<polygon fill="#000000" stroke="#000000" points="272.0056,-444.131 262.7148,-439.0388 266.8022,-448.8134 272.0056,-444.131"/>
+<text text-anchor="middle" x="323.5796" y="-508.6" font-family="Microsoft YaHei" font-size="14.00" fill="#000000"> 质量合格</text>
+</g>
+<!-- Warning&#45;&gt;Process1 -->
+<g id="edge6" class="edge">
+<title>Warning-&gt;Process1</title>
+<path fill="none" stroke="#000000" d="M175.5997,-492.1966C173.3857,-481.2338 172.6603,-467.856 178.1736,-457.2 180.2802,-453.1285 183.0327,-449.3925 186.183,-445.9849"/>
+<polygon fill="#000000" stroke="#000000" points="188.6949,-448.4282 193.619,-439.0472 183.9195,-443.31 188.6949,-448.4282"/>
+<text text-anchor="middle" x="226.9132" y="-461.4" font-family="Microsoft YaHei" font-size="14.00" fill="#000000"> 用户忽略警告</text>
+</g>
+<!-- Process2 -->
+<g id="node7" class="node">
+<title>Process2</title>
+<polygon fill="#ffffff" stroke="#000000" points="307.9996,-360.4019 158.0004,-360.4019 158.0004,-319.1981 307.9996,-319.1981 307.9996,-360.4019"/>
+<text text-anchor="middle" x="233" y="-344" font-family="Microsoft YaHei" font-size="14.00" fill="#000000">计算力学指标</text>
+<text text-anchor="middle" x="233" y="-327.2" font-family="Microsoft YaHei" font-size="14.00" fill="#000000">取向系数 η &amp; 理论效率</text>
+</g>
+<!-- Process1&#45;&gt;Process2 -->
+<g id="edge7" class="edge">
+<title>Process1-&gt;Process2</title>
+<path fill="none" stroke="#000000" d="M233,-397.7488C233,-389.5105 233,-379.8489 233,-370.802"/>
+<polygon fill="#000000" stroke="#000000" points="236.5001,-370.5862 233,-360.5862 229.5001,-370.5862 236.5001,-370.5862"/>
+</g>
+<!-- Viz -->
+<g id="node8" class="node">
+<title>Viz</title>
+<polygon fill="#ffffff" stroke="#000000" points="150.479,-281.8019 15.521,-281.8019 15.521,-240.5981 150.479,-240.5981 150.479,-281.8019"/>
+<text text-anchor="middle" x="83" y="-265.4" font-family="Microsoft YaHei" font-size="14.00" fill="#000000">生成纤维截面重构图</text>
+<text text-anchor="middle" x="83" y="-248.6" font-family="Microsoft YaHei" font-size="14.00" fill="#000000">(Canvas 动态绘制)</text>
+</g>
+<!-- Process2&#45;&gt;Viz -->
+<g id="edge9" class="edge">
+<title>Process2-&gt;Viz</title>
+<path fill="none" stroke="#000000" d="M193.5893,-319.1488C174.5451,-309.1696 151.5156,-297.1022 131.4131,-286.5685"/>
+<polygon fill="#000000" stroke="#000000" points="132.8898,-283.3909 122.4077,-281.8496 129.6408,-289.5912 132.8898,-283.3909"/>
+</g>
+<!-- Chart -->
+<g id="node9" class="node">
+<title>Chart</title>
+<polygon fill="#ffffff" stroke="#000000" points="297.6425,-281.8019 168.3575,-281.8019 168.3575,-240.5981 297.6425,-240.5981 297.6425,-281.8019"/>
+<text text-anchor="middle" x="233" y="-265.4" font-family="Microsoft YaHei" font-size="14.00" fill="#000000">生成角度分布直方图</text>
+<text text-anchor="middle" x="233" y="-248.6" font-family="Microsoft YaHei" font-size="14.00" fill="#000000">(0-90° 频率统计)</text>
+</g>
+<!-- Process2&#45;&gt;Chart -->
+<g id="edge10" class="edge">
+<title>Process2-&gt;Chart</title>
+<path fill="none" stroke="#000000" d="M233,-319.1488C233,-310.9105 233,-301.2489 233,-292.202"/>
+<polygon fill="#000000" stroke="#000000" points="236.5001,-291.9862 233,-281.9862 229.5001,-291.9862 236.5001,-291.9862"/>
+</g>
+<!-- Dashboard -->
+<g id="node10" class="node">
+<title>Dashboard</title>
+<polygon fill="#ffffff" stroke="#000000" points="448.2619,-279.2 315.7381,-279.2 315.7381,-243.2 448.2619,-243.2 448.2619,-279.2"/>
+<text text-anchor="middle" x="382" y="-257" font-family="Microsoft YaHei" font-size="14.00" fill="#000000">更新仪表盘数据显示</text>
+</g>
+<!-- Process2&#45;&gt;Dashboard -->
+<g id="edge8" class="edge">
+<title>Process2-&gt;Dashboard</title>
+<path fill="none" stroke="#000000" d="M272.148,-319.1488C292.5774,-308.3719 317.624,-295.1594 338.6393,-284.0735"/>
+<polygon fill="#000000" stroke="#000000" points="340.4643,-287.0679 347.6761,-279.3064 337.1983,-280.8766 340.4643,-287.0679"/>
+</g>
+<!-- ExportChoice -->
+<g id="node11" class="node">
+<title>ExportChoice</title>
+<polygon fill="#b3e5fc" stroke="#000000" points="233,-203.4 121.9277,-185.4 233,-167.4 344.0723,-185.4 233,-203.4"/>
+<text text-anchor="middle" x="233" y="-181.2" font-family="Microsoft YaHei" font-size="14.00" fill="#000000">用户点击导出?</text>
+</g>
+<!-- Viz&#45;&gt;ExportChoice -->
+<g id="edge11" class="edge">
+<title>Viz-&gt;ExportChoice</title>
+<path fill="none" stroke="#000000" d="M123.9882,-240.4873C146.7581,-228.9809 174.8344,-214.793 196.7908,-203.6977"/>
+<polygon fill="#000000" stroke="#000000" points="198.4461,-206.7828 205.7927,-199.1488 195.2889,-200.5352 198.4461,-206.7828"/>
+</g>
+<!-- Chart&#45;&gt;ExportChoice -->
+<g id="edge12" class="edge">
+<title>Chart-&gt;ExportChoice</title>
+<path fill="none" stroke="#000000" d="M233,-240.4873C233,-232.1698 233,-222.4512 233,-213.5124"/>
+<polygon fill="#000000" stroke="#000000" points="236.5001,-213.5078 233,-203.5078 229.5001,-213.5079 236.5001,-213.5078"/>
+</g>
+<!-- Dashboard&#45;&gt;ExportChoice -->
+<g id="edge13" class="edge">
+<title>Dashboard-&gt;ExportChoice</title>
+<path fill="none" stroke="#000000" d="M346.3108,-243.044C322.9012,-231.135 292.3984,-215.6175 268.9387,-203.6829"/>
+<polygon fill="#000000" stroke="#000000" points="270.5016,-200.5512 260.0017,-199.1364 267.3276,-206.7902 270.5016,-200.5512"/>
+</g>
+<!-- GenerateExcel -->
+<g id="node12" class="node">
+<title>GenerateExcel</title>
+<polygon fill="#ffffff" stroke="#000000" points="257.0442,-114.4019 88.9558,-114.4019 88.9558,-73.1981 257.0442,-73.1981 257.0442,-114.4019"/>
+<text text-anchor="middle" x="173" y="-98" font-family="Microsoft YaHei" font-size="14.00" fill="#000000">生成 Origin 格式数据表</text>
+<text text-anchor="middle" x="173" y="-81.2" font-family="Microsoft YaHei" font-size="14.00" fill="#000000">(Histogram/Pie/Raw)</text>
+</g>
+<!-- ExportChoice&#45;&gt;GenerateExcel -->
+<g id="edge14" class="edge">
+<title>ExportChoice-&gt;GenerateExcel</title>
+<path fill="none" stroke="#000000" d="M222.2732,-169.0238C213.9328,-156.2907 202.1457,-138.2958 192.1914,-123.0989"/>
+<polygon fill="#000000" stroke="#000000" points="194.9894,-120.9828 186.5821,-114.5354 189.1337,-124.8184 194.9894,-120.9828"/>
+<text text-anchor="middle" x="217.1413" y="-136.8" font-family="Microsoft YaHei" font-size="14.00" fill="#000000"> 是</text>
+</g>
+<!-- End -->
+<g id="node13" class="node">
+<title>End</title>
+<ellipse fill="#c8e6c9" stroke="#000000" cx="233" cy="-18" rx="27.8725" ry="18"/>
+<text text-anchor="middle" x="233" y="-13.8" font-family="Microsoft YaHei" font-size="14.00" fill="#000000">结束</text>
+</g>
+<!-- ExportChoice&#45;&gt;End -->
+<g id="edge15" class="edge">
+<title>ExportChoice-&gt;End</title>
+<path fill="none" stroke="#000000" d="M243.6739,-169.0642C256.591,-147.2296 275.5003,-107.2993 266,-73 263.0573,-62.3759 257.4554,-51.7435 251.6911,-42.6981"/>
+<polygon fill="#000000" stroke="#000000" points="254.4698,-40.5593 245.9651,-34.2409 248.6733,-44.4837 254.4698,-40.5593"/>
+<text text-anchor="middle" x="276.75" y="-89.6" font-family="Microsoft YaHei" font-size="14.00" fill="#000000"> 否</text>
+</g>
+<!-- GenerateExcel&#45;&gt;End -->
+<g id="edge16" class="edge">
+<title>GenerateExcel-&gt;End</title>
+<path fill="none" stroke="#000000" d="M189.3953,-73.0873C196.9852,-63.4986 206.0492,-52.0478 213.9422,-42.0763"/>
+<polygon fill="#000000" stroke="#000000" points="216.7766,-44.1348 220.2388,-34.1216 211.288,-39.7902 216.7766,-44.1348"/>
+</g>
+</g>
+</svg>

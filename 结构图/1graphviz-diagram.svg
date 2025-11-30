@@ -1,0 +1,176 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" version="1.1" viewBox="0 0 623 1094">
+  <defs>
+    <style>
+      .cls-1 {
+        font-size: 14px;
+      }
+
+      .cls-1, .cls-2, .cls-3, .cls-4, .cls-5 {
+        font-family: MicrosoftYaHei, 'Microsoft YaHei';
+        isolation: isolate;
+      }
+
+      .cls-6, .cls-7, .cls-8, .cls-9, .cls-10, .cls-11, .cls-12, .cls-13 {
+        stroke: #000;
+        stroke-miterlimit: 4;
+        stroke-width: 1px;
+      }
+
+      .cls-2 {
+        font-size: 14.8px;
+      }
+
+      .cls-3 {
+        font-size: 14.4px;
+      }
+
+      .cls-4 {
+        font-size: 20px;
+      }
+
+      .cls-7 {
+        fill: none;
+      }
+
+      .cls-8 {
+        fill: #e3f2fd;
+      }
+
+      .cls-9 {
+        fill: #f5f5f5;
+        stroke-dasharray: 5 2;
+      }
+
+      .cls-10 {
+        fill: #ffccbc;
+      }
+
+      .cls-11 {
+        fill: #e8f5e9;
+      }
+
+      .cls-12 {
+        fill: #fff3e0;
+      }
+
+      .cls-13 {
+        fill: #fff;
+      }
+
+      .cls-5 {
+        font-size: 13.8px;
+      }
+    </style>
+  </defs>
+  <!-- Generator: Adobe Illustrator 28.6.0, SVG Export Plug-In . SVG Version: 1.2.0 Build 709)  -->
+  <g>
+    <g id="_图层_1" data-name="图层_1">
+      <g id="clust1">
+        <polygon class="cls-9" points="159 809 159 114.8 481.1 114.8 481.1 809 159 809"/>
+        <text class="cls-3" transform="translate(214.1 130.6) scale(1.4 1)"><tspan x="0" y="0">浏览器客户端 (B/S架构)</tspan></text>
+      </g>
+      <g id="clust2">
+        <polygon class="cls-11" points="201.8 796.6 201.8 681.2 455.9 681.2 455.9 796.6 201.8 796.6"/>
+        <text class="cls-4" transform="translate(278.8 703.2)"><tspan x="0" y="0">交互界面层</tspan></text>
+      </g>
+      <g id="clust3">
+        <polygon class="cls-12" points="167 659 167 154.9 473.1 154.9 473.1 659 167 659"/>
+        <text class="cls-5" transform="translate(177.6 170) scale(1.4 1)"><tspan x="0" y="0">核心逻辑层 (JavaScript Engine)</tspan></text>
+      </g>
+      <g id="node1">
+        <ellipse class="cls-8" cx="320.1" cy="52" rx="56" ry="18"/>
+        <text class="cls-1" transform="translate(284.2 56.2)"><tspan x="0" y="0">用户 (User)</tspan></text>
+      </g>
+      <g id="node4">
+        <polygon class="cls-10" points="328.8 195.1 175.3 195.1 175.3 199.1 171.3 199.1 171.3 203.1 175.3 203.1 175.3 228.3 171.3 228.3 171.3 232.3 175.3 232.3 175.3 236.3 328.8 236.3 328.8 195.1"/>
+        <polyline class="cls-7" points="175.3 199.1 179.3 199.1 179.3 203.1 175.3 203.1"/>
+        <polyline class="cls-7" points="175.3 228.3 179.3 228.3 179.3 232.3 175.3 232.3"/>
+        <text class="cls-1" transform="translate(195.2 211.5)"><tspan x="0" y="0">1. 智能导入与解析</tspan></text>
+        <text class="cls-1" transform="translate(196.8 228.3)"><tspan x="0" y="0">(SheetJS Engine)</tspan></text>
+      </g>
+      <g id="edge1">
+        <path class="cls-7" d="M266,63.9c-23.1,6.7-48,15.7-55.5,24.8-21.8,26.4-24.3,67-22.8,94.8"/>
+        <polygon class="cls-6" points="191.2 183.3 188.4 193.6 184.2 183.8 191.2 183.3"/>
+        <text class="cls-1" transform="translate(211.9 101.3)"><tspan x="0" y="0">上传Excel/CSV</tspan></text>
+      </g>
+      <g id="node9">
+        <polygon class="cls-10" points="465.4 195.1 346.8 195.1 346.8 199.1 342.8 199.1 342.8 203.1 346.8 203.1 346.8 228.3 342.8 228.3 342.8 232.3 346.8 232.3 346.8 236.3 465.4 236.3 465.4 195.1"/>
+        <polyline class="cls-7" points="346.8 199.1 350.8 199.1 350.8 203.1 346.8 203.1"/>
+        <polyline class="cls-7" points="346.8 228.3 350.8 228.3 350.8 232.3 346.8 232.3"/>
+        <text class="cls-1" transform="translate(356.2 211.5)"><tspan x="0" y="0">6. 科研数据导出</tspan></text>
+        <text class="cls-1" transform="translate(351 228.3)"><tspan x="0" y="0">(Origin Adaptor)</tspan></text>
+      </g>
+      <g id="edge8">
+        <path class="cls-7" d="M329.1,69.3c-.1,10.2.2,23.2,2.1,34.6,4.4,27.1,14,56.9,21.8,78.4"/>
+        <polygon class="cls-6" points="356.3 181.3 356.5 191.9 349.8 183.8 356.3 181.3"/>
+        <text class="cls-1" transform="translate(340.3 99.8)"><tspan x="0" y="0">下载结果</tspan></text>
+      </g>
+      <g id="node2">
+        <polygon class="cls-13" points="331 788.5 331 722.1 451 722.1 451 788.5 331 788.5"/>
+        <text class="cls-1" transform="translate(349 738.7)"><tspan x="0" y="0">交互式仪表盘</tspan></text>
+        <line class="cls-7" x1="331" y1="746.9" x2="451" y2="746.9"/>
+        <text class="cls-1" transform="translate(349 763.5)"><tspan x="0" y="0">关键指标展示</tspan></text>
+        <text class="cls-1" transform="translate(334.6 780.3)"><tspan x="0" y="0">(Count, Avg θ, η)</tspan></text>
+      </g>
+      <g id="node3">
+        <polygon class="cls-13" points="215.2 788.5 215.2 722.1 316 722.1 316 788.5 215.2 788.5"/>
+        <text class="cls-1" transform="translate(230.6 738.7)"><tspan x="0" y="0">参数控制区</tspan></text>
+        <line class="cls-7" x1="215.2" y1="746.9" x2="316" y2="746.9"/>
+        <text class="cls-1" transform="translate(223.6 763.5)"><tspan x="0" y="0">原图尺寸设定</tspan></text>
+        <text class="cls-1" transform="translate(223.6 780.3)"><tspan x="0" y="0">画布更新按钮</tspan></text>
+      </g>
+      <g id="node5">
+        <polygon class="cls-10" points="371.5 318.8 234.6 318.8 234.6 322.8 230.6 322.8 230.6 326.8 234.6 326.8 234.6 352 230.6 352 230.6 356 234.6 356 234.6 360 371.5 360 371.5 318.8"/>
+        <polyline class="cls-7" points="234.6 322.8 238.6 322.8 238.6 326.8 234.6 326.8"/>
+        <polyline class="cls-7" points="234.6 352 238.6 352 238.6 356 234.6 356"/>
+        <text class="cls-1" transform="translate(253.2 335.2)"><tspan x="0" y="0">2. 数据质量诊断</tspan></text>
+        <text class="cls-1" transform="translate(233.1 352)"><tspan x="0" y="0">(Quality Assessment)</tspan></text>
+      </g>
+      <path class="cls-7" d="M258.3,236.3c1.2,5.2,2.4,11.7,2.4,17.6v43c0,5.2,5.3,10,12.2,14.1"/>
+      <polygon class="cls-6" points="275.7 309 279.8 318.8 270.5 313.7 275.7 309"/>
+      <text class="cls-1" transform="translate(265.5 276.3)"><tspan x="0" y="0">原始数据流</tspan></text>
+      <g id="node6">
+        <polygon class="cls-10" points="387.5 433.6 229.1 433.6 229.1 437.6 225.1 437.6 225.1 441.6 229.1 441.6 229.1 466.8 225.1 466.8 225.1 470.8 229.1 470.8 229.1 474.8 387.5 474.8 387.5 433.6"/>
+        <polyline class="cls-7" points="229.1 437.6 233.1 437.6 233.1 441.6 229.1 441.6"/>
+        <polyline class="cls-7" points="229.1 466.8 233.1 466.8 233.1 470.8 229.1 470.8"/>
+        <text class="cls-1" transform="translate(258.4 450)"><tspan x="0" y="0">3. 微观参数计算</tspan></text>
+        <text class="cls-1" transform="translate(225.5 466.8)"><tspan x="0" y="0">(Micromechanics Model)</tspan></text>
+      </g>
+      <path class="cls-7" d="M291.6,361.4c2.2,4.4,4.2,9.8,4.2,14.8v36c0,3.5.6,7.3,1.4,10.8"/>
+      <polygon class="cls-6" points="300.7 422.2 298.2 432.5 293.8 422.9 300.7 422.2"/>
+      <text class="cls-1" transform="translate(301.1 392.2)"><tspan x="0" y="0">清洗后数据</tspan></text>
+      <path class="cls-7" d="M394.2,455.6c14.7,5.2,25.5,12.4,25.5,22.6v43.8c0,21.2,25.8,22.7,33.4,43.5,4.7,13,4.8,16.9,0,29.8-8.3,22.3-27,45.6-42.9,62.7"/>
+      <polygon class="cls-6" points="416 656.2 408 663.2 409.9 652.8 416 656.2"/>
+      <text class="cls-1" transform="translate(422.7 533.7)"><tspan x="0" y="0">更新数值</tspan></text>
+      <g id="node7">
+        <polygon class="cls-10" points="299.5 577.8 177.8 577.8 177.8 581.8 173.8 581.8 173.8 585.8 177.8 585.8 177.8 611 173.8 611 173.8 615 177.8 615 177.8 619 299.5 619 299.5 577.8"/>
+        <polyline class="cls-7" points="177.8 581.8 181.8 581.8 181.8 585.8 177.8 585.8"/>
+        <polyline class="cls-7" points="177.8 611 181.8 611 181.8 615 177.8 615"/>
+        <text class="cls-1" transform="translate(195.8 594.2)"><tspan x="0" y="0">4. 可视化重构</tspan></text>
+        <text class="cls-1" transform="translate(178.1 611)"><tspan x="0" y="0">(Canvas Renderer)</tspan></text>
+      </g>
+      <path class="cls-7" d="M273.2,475.8c-13.6,4.7-24.5,11.1-24.5,19.5v51.8c0,6-.8,12.6-1.7,18.3"/>
+      <polygon class="cls-6" points="250.5 563.7 246.1 573.4 243.5 563.1 250.5 563.7"/>
+      <text class="cls-1" transform="translate(191.5 529.6)"><tspan x="0" y="0">几何参数</tspan></text>
+      <g id="node8">
+        <polygon class="cls-10" points="443.8 577.8 314.4 577.8 314.4 581.8 310.4 581.8 310.4 585.8 314.4 585.8 314.4 611 310.4 611 310.4 615 314.4 615 314.4 619 443.8 619 443.8 577.8"/>
+        <polyline class="cls-7" points="314.4 581.8 318.4 581.8 318.4 585.8 314.4 585.8"/>
+        <polyline class="cls-7" points="314.4 611 318.4 611 318.4 615 314.4 615"/>
+        <text class="cls-1" transform="translate(329.2 594.2)"><tspan x="0" y="0">5. 统计图表生成</tspan></text>
+        <text class="cls-1" transform="translate(314.8 611)"><tspan x="0" y="0">(Distribution Logic)</tspan></text>
+      </g>
+      <path class="cls-7" d="M312.1,475.8c4.2,6,8.3,13.6,8.3,20.6v54.9c0,7.6,6.7,14.8,14.8,20.7"/>
+      <polygon class="cls-6" points="334.4 567.2 338.1 577.1 329 571.6 334.4 567.2"/>
+      <text class="cls-1" transform="translate(323.7 531.6)"><tspan x="0" y="0">统计参数</tspan></text>
+      <path class="cls-7" d="M220.7,620.6c3.3,20.9,9.1,58.1,13.3,85.3"/>
+      <polygon class="cls-6" points="238.5 705.8 236.2 716.2 231.5 706.6 238.5 705.8"/>
+      <text class="cls-1" transform="translate(231.1 646.4)"><tspan x="0" y="0">渲染反馈</tspan></text>
+      <g id="edge9">
+        <path class="cls-7" d="M390.2,194.7c26-27.5,60.8-75.2,31.5-110.3-7.3-8.8-18.3-15.6-30.4-20.9"/>
+        <polygon class="cls-6" points="388.8 66.7 378.5 58.6 393.3 60.1 388.8 66.7"/>
+        <text class="cls-2" transform="translate(424.6 97.7) scale(1.3 1)"><tspan x="0" y="0">生成.xlsx</tspan></text>
+      </g>
+    </g>
+  </g>
+</svg>

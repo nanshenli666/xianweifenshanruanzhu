@@ -1,0 +1,128 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="974pt" height="381pt" viewBox="0.00 0.00 973.63 381.00">
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(4 377)">
+<title>Algorithm</title>
+<polygon fill="#ffffff" stroke="transparent" points="-4,4 -4,-377 969.6305,-377 969.6305,4 -4,4"/>
+<g id="clust1" class="cluster">
+<title>cluster_Input</title>
+<polygon fill="#e1f5fe" stroke="#000000" points="4,-8 4,-365 182.0155,-365 182.0155,-8 4,-8"/>
+<text text-anchor="middle" x="93.0077" y="-348.4" font-family="Microsoft YaHei" font-size="14.00" fill="#000000">输入参数 (ImageJ Raw Data)</text>
+</g>
+<g id="clust2" class="cluster">
+<title>cluster_Calc</title>
+<polygon fill="#fff3e0" stroke="#000000" points="203.0155,-159 203.0155,-302 786.0421,-302 786.0421,-159 203.0155,-159"/>
+<text text-anchor="middle" x="494.5288" y="-285.4" font-family="Microsoft YaHei" font-size="14.00" fill="#000000">核心计算引擎</text>
+</g>
+<g id="clust3" class="cluster">
+<title>cluster_Output</title>
+<polygon fill="#e8f5e9" stroke="#000000" points="807.0421,-99 807.0421,-302 957.6305,-302 957.6305,-99 807.0421,-99"/>
+<text text-anchor="middle" x="882.3363" y="-285.4" font-family="Microsoft YaHei" font-size="14.00" fill="#000000">输出结果</text>
+</g>
+<!-- d_minor -->
+<g id="node1" class="node">
+<title>d_minor</title>
+<ellipse fill="#ffffff" stroke="#000000" cx="93.0077" cy="-260" rx="71.586" ry="71.586"/>
+<text text-anchor="middle" x="93.0077" y="-264.2" font-family="Microsoft YaHei" font-size="14.00" fill="#000000">短轴 (Minor)</text>
+<text text-anchor="middle" x="93.0077" y="-247.4" font-family="Microsoft YaHei" font-size="14.00" fill="#000000">(纤维直径)</text>
+</g>
+<!-- AngleCalc -->
+<g id="node3" class="node">
+<title>AngleCalc</title>
+<polygon fill="#ffe0b2" stroke="#000000" points="376.5901,-208.6019 210.8236,-208.6019 210.8236,-167.3981 376.5901,-167.3981 376.5901,-208.6019"/>
+<text text-anchor="middle" x="293.7069" y="-192.2" font-family="Microsoft YaHei" font-size="14.00" fill="#000000">单根纤维倾角计算</text>
+<text text-anchor="middle" x="293.7069" y="-175.4" font-family="Microsoft YaHei" font-size="14.00" fill="#000000">θ = arccos(Minor / Major)</text>
+</g>
+<!-- d_minor&#45;&gt;AngleCalc -->
+<g id="edge1" class="edge">
+<title>d_minor-&gt;AngleCalc</title>
+<path fill="none" stroke="#000000" d="M160.6755,-235.7245C181.8928,-228.1128 205.2983,-219.7162 226.4847,-212.1157"/>
+<polygon fill="#000000" stroke="#000000" points="227.8163,-215.3565 236.047,-208.6852 225.4525,-208.7676 227.8163,-215.3565"/>
+</g>
+<!-- d_major -->
+<g id="node2" class="node">
+<title>d_major</title>
+<ellipse fill="#ffffff" stroke="#000000" cx="93.0077" cy="-93" rx="77.0155" ry="77.0155"/>
+<text text-anchor="middle" x="93.0077" y="-97.2" font-family="Microsoft YaHei" font-size="14.00" fill="#000000">长轴 (Major)</text>
+<text text-anchor="middle" x="93.0077" y="-80.4" font-family="Microsoft YaHei" font-size="14.00" fill="#000000">(投影长度)</text>
+</g>
+<!-- d_major&#45;&gt;AngleCalc -->
+<g id="edge2" class="edge">
+<title>d_major-&gt;AngleCalc</title>
+<path fill="none" stroke="#000000" d="M162.6393,-125.9598C188.2262,-138.0712 216.7618,-151.5784 240.6576,-162.8894"/>
+<polygon fill="#000000" stroke="#000000" points="239.3746,-166.1543 249.9106,-167.2692 242.3695,-159.8273 239.3746,-166.1543"/>
+</g>
+<!-- OrientationCalc -->
+<g id="node4" class="node">
+<title>OrientationCalc</title>
+<polygon fill="#ffe0b2" stroke="#000000" points="753.2933,-268.6019 628.1443,-268.6019 628.1443,-227.3981 753.2933,-227.3981 753.2933,-268.6019"/>
+<text text-anchor="middle" x="690.7188" y="-252.2" font-family="Microsoft YaHei" font-size="14.00" fill="#000000">取向系数聚合</text>
+<text text-anchor="middle" x="690.7188" y="-235.4" font-family="Microsoft YaHei" font-size="14.00" fill="#000000">η = Σ cos²(θ) / N</text>
+</g>
+<!-- AngleCalc&#45;&gt;OrientationCalc -->
+<g id="edge3" class="edge">
+<title>AngleCalc-&gt;OrientationCalc</title>
+<path fill="none" stroke="#000000" d="M376.7069,-202.9383C388.9978,-205.0413 401.5202,-207.1233 413.3983,-209 482.6827,-219.9466 561.9517,-230.9414 617.947,-238.4534"/>
+<polygon fill="#000000" stroke="#000000" points="617.7482,-241.9579 628.124,-239.8148 618.6764,-235.0197 617.7482,-241.9579"/>
+<text text-anchor="middle" x="453.6483" y="-225.2" font-family="Microsoft YaHei" font-size="14.00" fill="#000000">  统计聚合  </text>
+</g>
+<!-- Dispersion -->
+<g id="node5" class="node">
+<title>Dispersion</title>
+<polygon fill="#ffe0b2" stroke="#000000" points="777.8658,-208.6019 603.5718,-208.6019 603.5718,-167.3981 777.8658,-167.3981 777.8658,-208.6019"/>
+<text text-anchor="middle" x="690.7188" y="-192.2" font-family="Microsoft YaHei" font-size="14.00" fill="#000000">空间重构逻辑</text>
+<text text-anchor="middle" x="690.7188" y="-175.4" font-family="Microsoft YaHei" font-size="14.00" fill="#000000">(Monte Carlo / 真实坐标映射)</text>
+</g>
+<!-- AngleCalc&#45;&gt;Dispersion -->
+<g id="edge5" class="edge">
+<title>AngleCalc-&gt;Dispersion</title>
+<path fill="none" stroke="#000000" d="M376.4503,-188C439.5677,-188 526.6864,-188 593.1932,-188"/>
+<polygon fill="#000000" stroke="#000000" points="593.2666,-191.5001 603.2666,-188 593.2665,-184.5001 593.2666,-191.5001"/>
+<text text-anchor="middle" x="453.6483" y="-192.2" font-family="Microsoft YaHei" font-size="14.00" fill="#000000">  几何形态  </text>
+</g>
+<!-- Result_Theta -->
+<g id="node6" class="node">
+<title>Result_Theta</title>
+<polygon fill="#ffffff" stroke="#000000" points="943.4253,-148.6019 815.2473,-148.6019 815.2473,-107.3981 949.4253,-107.3981 949.4253,-142.6019 943.4253,-148.6019"/>
+<polyline fill="none" stroke="#000000" points="943.4253,-148.6019 943.4253,-142.6019 "/>
+<polyline fill="none" stroke="#000000" points="949.4253,-142.6019 943.4253,-142.6019 "/>
+<text text-anchor="middle" x="882.3363" y="-132.2" font-family="Microsoft YaHei" font-size="14.00" fill="#000000">单体角度分布</text>
+<text text-anchor="middle" x="882.3363" y="-115.4" font-family="Microsoft YaHei" font-size="14.00" fill="#000000">(Probability Density)</text>
+</g>
+<!-- AngleCalc&#45;&gt;Result_Theta -->
+<g id="edge4" class="edge">
+<title>AngleCalc-&gt;Result_Theta</title>
+<path fill="none" stroke="#000000" d="M376.4836,-179.5624C490.4066,-167.9501 693.9928,-147.1982 804.985,-135.8846"/>
+<polygon fill="#000000" stroke="#000000" points="805.5102,-139.3492 815.1037,-134.8531 804.8003,-132.3853 805.5102,-139.3492"/>
+<text text-anchor="middle" x="548.6469" y="-169.2" font-family="Microsoft YaHei" font-size="14.00" fill="#000000">  直方图数据  </text>
+</g>
+<!-- Result_Eta -->
+<g id="node7" class="node">
+<title>Result_Eta</title>
+<polygon fill="#ffffff" stroke="#000000" points="928.3333,-268.6019 830.3393,-268.6019 830.3393,-227.3981 934.3333,-227.3981 934.3333,-262.6019 928.3333,-268.6019"/>
+<polyline fill="none" stroke="#000000" points="928.3333,-268.6019 928.3333,-262.6019 "/>
+<polyline fill="none" stroke="#000000" points="934.3333,-262.6019 928.3333,-262.6019 "/>
+<text text-anchor="middle" x="882.3363" y="-252.2" font-family="Microsoft YaHei" font-size="14.00" fill="#000000">力学评估指标</text>
+<text text-anchor="middle" x="882.3363" y="-235.4" font-family="Microsoft YaHei" font-size="14.00" fill="#000000">(Efficiency %)</text>
+</g>
+<!-- OrientationCalc&#45;&gt;Result_Eta -->
+<g id="edge6" class="edge">
+<title>OrientationCalc-&gt;Result_Eta</title>
+<path fill="none" stroke="#000000" d="M753.4615,-248C774.8477,-248 798.7393,-248 820.0866,-248"/>
+<polygon fill="#000000" stroke="#000000" points="820.3397,-251.5001 830.3397,-248 820.3397,-244.5001 820.3397,-251.5001"/>
+</g>
+<!-- Result_Img -->
+<g id="node8" class="node">
+<title>Result_Img</title>
+<polygon fill="#ffffff" stroke="#000000" points="926.3055,-208.6019 832.3671,-208.6019 832.3671,-167.3981 932.3055,-167.3981 932.3055,-202.6019 926.3055,-208.6019"/>
+<polyline fill="none" stroke="#000000" points="926.3055,-208.6019 926.3055,-202.6019 "/>
+<polyline fill="none" stroke="#000000" points="932.3055,-202.6019 926.3055,-202.6019 "/>
+<text text-anchor="middle" x="882.3363" y="-192.2" font-family="Microsoft YaHei" font-size="14.00" fill="#000000">可视化图像</text>
+<text text-anchor="middle" x="882.3363" y="-175.4" font-family="Microsoft YaHei" font-size="14.00" fill="#000000">(Visualization)</text>
+</g>
+<!-- Dispersion&#45;&gt;Result_Img -->
+<g id="edge7" class="edge">
+<title>Dispersion-&gt;Result_Img</title>
+<path fill="none" stroke="#000000" d="M778.1165,-188C792.9038,-188 807.9604,-188 821.8627,-188"/>
+<polygon fill="#000000" stroke="#000000" points="822.2453,-191.5001 832.2452,-188 822.2452,-184.5001 822.2453,-191.5001"/>
+</g>
+</g>
+</svg>
